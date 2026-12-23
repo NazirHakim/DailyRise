@@ -1,0 +1,8 @@
+{
+  "name": "DailyRise",
+  "description": "Offline daily motivational quote wallpaper app with curated backgrounds, rotating non-repeating quotes, lock screen safe-zone previews, and native Kotlin Jetpack Compose Android source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

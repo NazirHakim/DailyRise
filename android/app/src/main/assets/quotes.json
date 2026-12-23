@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "student_01",
+    "text": "Study today so your future self wakes up proud.",
+    "highlightWords": [
+      "future",
+      "proud"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_02",
+    "text": "Small daily pages beat one frantic night before exams.",
+    "highlightWords": [
+      "daily",
+      "beat"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_03",
+    "text": "Confusion is the doorway right before understanding arrives.",
+    "highlightWords": [
+      "doorway",
+      "understanding"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_04",
+    "text": "Ask the question once and keep the answer forever.",
+    "highlightWords": [
+      "question",
+      "forever"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_05",
+    "text": "Your notes are quiet kindness to tomorrow's mind.",
+    "highlightWords": [
+      "kindness",
+      "tomorrow's"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_06",
+    "text": "Every expert once stared blankly at chapter one.",
+    "highlightWords": [
+      "expert",
+      "chapter one"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_07",
+    "text": "Rest sharpens recall better than another tired hour.",
+    "highlightWords": [
+      "Rest",
+      "recall"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_08",
+    "text": "Learn the why, and the formulas stop feeling heavy.",
+    "highlightWords": [
+      "why",
+      "stop feeling heavy"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_09",
+    "text": "Show up for the lecture even when focus feels thin.",
+    "highlightWords": [
+      "Show up",
+      "focus"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_10",
+    "text": "Curiosity turns a long syllabus into a treasure map.",
+    "highlightWords": [
+      "Curiosity",
+      "treasure map"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_11",
+    "text": "Mistakes on practice tests protect the score that counts.",
+    "highlightWords": [
+      "Mistakes",
+      "protect"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_12",
+    "text": "One distraction-free hour teaches more than three noisy ones.",
+    "highlightWords": [
+      "distraction-free",
+      "teaches more"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_13",
+    "text": "Write it in your own words until it feels natural.",
+    "highlightWords": [
+      "own words",
+      "natural"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_14",
+    "text": "Patience with hard subjects builds a calmer mind.",
+    "highlightWords": [
+      "Patience",
+      "calmer mind"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_15",
+    "text": "Your degree is earned on ordinary Tuesday evenings.",
+    "highlightWords": [
+      "ordinary",
+      "evenings"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_16",
+    "text": "Compare your chapter ten to your own chapter one.",
+    "highlightWords": [
+      "own",
+      "chapter one"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_17",
+    "text": "Teach a tough concept aloud to see what you truly know.",
+    "highlightWords": [
+      "Teach",
+      "truly know"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_18",
+    "text": "Discipline opens the desk when motivation sleeps late.",
+    "highlightWords": [
+      "Discipline",
+      "motivation"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_19",
+    "text": "Slow reading builds deep memory that survives stress.",
+    "highlightWords": [
+      "Slow reading",
+      "deep memory"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_20",
+    "text": "Hard semesters forge habits that last a lifetime.",
+    "highlightWords": [
+      "Hard semesters",
+      "lifetime"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_21",
+    "text": "Keep the phone across the room while your mind builds.",
+    "highlightWords": [
+      "across the room",
+      "builds"
+    ],
+    "author": null,
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_22",
+    "text": "The roots of education are bitter, but the fruit is sweet.",
+    "highlightWords": [
+      "bitter",
+      "sweet"
+    ],
+    "author": "Aristotle",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_23",
+    "text": "Knowing yourself is the beginning of all wisdom.",
+    "highlightWords": [
+      "Knowing yourself",
+      "wisdom"
+    ],
+    "author": "Aristotle",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_24",
+    "text": "Education is the kindling of a flame, not filling a vessel.",
+    "highlightWords": [
+      "kindling",
+      "flame"
+    ],
+    "author": "Socrates",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_25",
+    "text": "Well begun is half done.",
+    "highlightWords": [
+      "Well begun",
+      "half done"
+    ],
+    "author": "Aristotle",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_26",
+    "text": "An investment in knowledge pays the best interest.",
+    "highlightWords": [
+      "knowledge",
+      "best interest"
+    ],
+    "author": "Benjamin Franklin",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_27",
+    "text": "Learning never exhausts the mind.",
+    "highlightWords": [
+      "Learning",
+      "never exhausts"
+    ],
+    "author": "Leonardo da Vinci",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_28",
+    "text": "We learn not for school, but for life.",
+    "highlightWords": [
+      "not for school",
+      "for life"
+    ],
+    "author": "Seneca",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_29",
+    "text": "It does not matter how slowly you go as long as you do not stop.",
+    "highlightWords": [
+      "slowly",
+      "do not stop"
+    ],
+    "author": "Confucius",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "student_30",
+    "text": "Real knowledge is to know the extent of one's ignorance.",
+    "highlightWords": [
+      "Real knowledge",
+      "ignorance"
+    ],
+    "author": "Confucius",
+    "interests": [
+      "Student"
+    ]
+  },
+  {
+    "id": "gym_01",
+    "text": "Lift with control; ego drops the weight faster than fatigue.",
+    "highlightWords": [
+      "control",
+      "ego"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_02",
+    "text": "The hardest rep is walking through the gym door.",
+    "highlightWords": [
+      "hardest rep",
+      "door"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_03",
+    "text": "Consistency outlifts talent every single season.",
+    "highlightWords": [
+      "Consistency",
+      "outlifts"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_04",
+    "text": "Respect the warm-up; it buys you ten more strong years.",
+    "highlightWords": [
+      "warm-up",
+      "strong years"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_05",
+    "text": "Your body keeps quiet records of every skipped shortcut.",
+    "highlightWords": [
+      "records",
+      "shortcut"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_06",
+    "text": "Strong habits feel heavy at first, then hold you up.",
+    "highlightWords": [
+      "Strong habits",
+      "hold you up"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_07",
+    "text": "Chase clean form before you chase heavier plates.",
+    "highlightWords": [
+      "clean form",
+      "heavier plates"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_08",
+    "text": "Sleep and water finish the work the barbell started.",
+    "highlightWords": [
+      "Sleep",
+      "water"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_09",
+    "text": "Some days you break records; some days you keep the streak.",
+    "highlightWords": [
+      "break records",
+      "keep the streak"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_10",
+    "text": "Earn your rest with honest effort, not empty exhaustion.",
+    "highlightWords": [
+      "honest effort",
+      "rest"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_11",
+    "text": "Strength grows in the pause between effort and recovery.",
+    "highlightWords": [
+      "pause",
+      "recovery"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_12",
+    "text": "Do not wait to feel ready before lacing up your shoes.",
+    "highlightWords": [
+      "ready",
+      "lacing up"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_13",
+    "text": "Quiet discipline builds louder results than loud hype.",
+    "highlightWords": [
+      "Quiet discipline",
+      "louder results"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_14",
+    "text": "Every drop of sweat is a vote for your stronger self.",
+    "highlightWords": [
+      "sweat",
+      "stronger self"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_15",
+    "text": "One more clean set beats three sloppy ones.",
+    "highlightWords": [
+      "clean set",
+      "sloppy"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_16",
+    "text": "Show up sore, scale wisely, and never lose the rhythm.",
+    "highlightWords": [
+      "scale wisely",
+      "rhythm"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_17",
+    "text": "The iron never lies about the work you put in.",
+    "highlightWords": [
+      "iron",
+      "never lies"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_18",
+    "text": "Build a body you can trust when life gets steep.",
+    "highlightWords": [
+      "trust",
+      "steep"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_19",
+    "text": "Progress whispers for months before it shouts.",
+    "highlightWords": [
+      "whispers",
+      "shouts"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_20",
+    "text": "Leave the phone down and stay inside the set.",
+    "highlightWords": [
+      "phone down",
+      "inside the set"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_21",
+    "text": "Breathe through the burn; panic wastes good energy.",
+    "highlightWords": [
+      "Breathe",
+      "energy"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_22",
+    "text": "Train for energy today and independence decades ahead.",
+    "highlightWords": [
+      "energy",
+      "independence"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_23",
+    "text": "Small plates add up to heavy bars over time.",
+    "highlightWords": [
+      "Small plates",
+      "heavy bars"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_24",
+    "text": "No citizen has a right to be an amateur in physical training.",
+    "highlightWords": [
+      "right",
+      "physical training"
+    ],
+    "author": "Socrates",
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_25",
+    "text": "Difficulties strengthen the mind, as labor does the body.",
+    "highlightWords": [
+      "strengthen",
+      "labor"
+    ],
+    "author": "Seneca",
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_26",
+    "text": "First say to yourself what you would be; then do what you must.",
+    "highlightWords": [
+      "say",
+      "do"
+    ],
+    "author": "Epictetus",
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_27",
+    "text": "Energy and persistence conquer all things.",
+    "highlightWords": [
+      "persistence",
+      "conquer"
+    ],
+    "author": "Benjamin Franklin",
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_28",
+    "text": "He who conquers himself is the mightiest warrior.",
+    "highlightWords": [
+      "conquers himself",
+      "mightiest"
+    ],
+    "author": "Confucius",
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_29",
+    "text": "Endurance is not just bearing hardship, but mastering it.",
+    "highlightWords": [
+      "Endurance",
+      "mastering"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "gym_30",
+    "text": "The body achieves what a steady mind refuses to quit.",
+    "highlightWords": [
+      "steady mind",
+      "refuses"
+    ],
+    "author": null,
+    "interests": [
+      "Gym"
+    ]
+  },
+  {
+    "id": "job_career_01",
+    "text": "Become reliable enough that calm follows your name.",
+    "highlightWords": [
+      "reliable",
+      "calm"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_02",
+    "text": "Clear writing saves more hours than faster meetings.",
+    "highlightWords": [
+      "Clear writing",
+      "saves"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_03",
+    "text": "Protect your mornings for work that actually moves things.",
+    "highlightWords": [
+      "mornings",
+      "moves things"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_04",
+    "text": "A calm reputation outlasts a loud promotion.",
+    "highlightWords": [
+      "calm reputation",
+      "outlasts"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_05",
+    "text": "Fix the root cause quietly instead of blaming the room.",
+    "highlightWords": [
+      "root cause",
+      "blaming"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_06",
+    "text": "Learn one sharp skill each quarter and compound quietly.",
+    "highlightWords": [
+      "sharp skill",
+      "compound"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_07",
+    "text": "Good work travels further when you share credit generously.",
+    "highlightWords": [
+      "credit",
+      "generously"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_08",
+    "text": "Prepare ten minutes early and own the whole meeting.",
+    "highlightWords": [
+      "ten minutes early",
+      "own"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_09",
+    "text": "Say no politely so your yes still holds weight.",
+    "highlightWords": [
+      "no politely",
+      "yes"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_10",
+    "text": "Solve the boring bottleneck nobody else wants to touch.",
+    "highlightWords": [
+      "bottleneck",
+      "nobody"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_11",
+    "text": "Your calendar reveals your priorities better than your goals.",
+    "highlightWords": [
+      "calendar",
+      "priorities"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_12",
+    "text": "Deliver simple promises before chasing bold titles.",
+    "highlightWords": [
+      "simple promises",
+      "bold titles"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_13",
+    "text": "Stay curious after the interview, not only before it.",
+    "highlightWords": [
+      "curious",
+      "after"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_14",
+    "text": "Feedback stings for a minute and pays off for years.",
+    "highlightWords": [
+      "Feedback",
+      "pays off"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_15",
+    "text": "Busy feels productive; finished actually moves your career.",
+    "highlightWords": [
+      "Busy",
+      "finished"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_16",
+    "text": "Keep a quiet log of the problems you solved this month.",
+    "highlightWords": [
+      "quiet log",
+      "solved"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_17",
+    "text": "Kindness under pressure is the rarest leadership skill.",
+    "highlightWords": [
+      "Kindness",
+      "pressure"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_18",
+    "text": "Leave every team slightly stronger than you found it.",
+    "highlightWords": [
+      "stronger",
+      "found it"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_19",
+    "text": "Do not confuse urgent emails with important work.",
+    "highlightWords": [
+      "urgent",
+      "important"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_20",
+    "text": "Master your craft; titles eventually catch up.",
+    "highlightWords": [
+      "Master",
+      "craft"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_21",
+    "text": "Listen twice as carefully when you disagree most.",
+    "highlightWords": [
+      "Listen",
+      "disagree"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_22",
+    "text": "Luck visits people who keep shipping clean work.",
+    "highlightWords": [
+      "Luck",
+      "clean work"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_23",
+    "text": "Take real breaks so you return with sharp judgment.",
+    "highlightWords": [
+      "real breaks",
+      "judgment"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_24",
+    "text": "Pleasure in the job puts perfection in the work.",
+    "highlightWords": [
+      "Pleasure",
+      "perfection"
+    ],
+    "author": "Aristotle",
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_25",
+    "text": "We are what we repeatedly do. Excellence is a habit.",
+    "highlightWords": [
+      "repeatedly do",
+      "habit"
+    ],
+    "author": "Aristotle",
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_26",
+    "text": "Lost time is never found again.",
+    "highlightWords": [
+      "Lost time",
+      "never found"
+    ],
+    "author": "Benjamin Franklin",
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_27",
+    "text": "Diligence is the mother of good luck.",
+    "highlightWords": [
+      "Diligence",
+      "good luck"
+    ],
+    "author": "Benjamin Franklin",
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_28",
+    "text": "Waste no more time arguing what a good man should be. Be one.",
+    "highlightWords": [
+      "Be one",
+      "Waste no more"
+    ],
+    "author": "Marcus Aurelius",
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_29",
+    "text": "The best way to predict the future is to shape today's work.",
+    "highlightWords": [
+      "shape",
+      "today's work"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "job_career_30",
+    "text": "Guard your integrity; it takes decades to build.",
+    "highlightWords": [
+      "integrity",
+      "decades"
+    ],
+    "author": null,
+    "interests": [
+      "Job/Career"
+    ]
+  },
+  {
+    "id": "developer_01",
+    "text": "Simple code survives long after clever code breaks.",
+    "highlightWords": [
+      "Simple code",
+      "clever code"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_02",
+    "text": "Name things honestly and half the bug reports vanish.",
+    "highlightWords": [
+      "honestly",
+      "vanish"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_03",
+    "text": "Delete unused lines; less surface means fewer surprises.",
+    "highlightWords": [
+      "Delete",
+      "fewer surprises"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_04",
+    "text": "Read the error message slowly before touching the keyboard.",
+    "highlightWords": [
+      "Read",
+      "error message"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_05",
+    "text": "Small commits make bold refactors feel safe.",
+    "highlightWords": [
+      "Small commits",
+      "safe"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_06",
+    "text": "Write code for the tired teammate reading it next year.",
+    "highlightWords": [
+      "tired teammate",
+      "next year"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_07",
+    "text": "Reproduce the bug cleanly before guessing the fix.",
+    "highlightWords": [
+      "Reproduce",
+      "guessing"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_08",
+    "text": "Measure first; premature speed creates lasting knots.",
+    "highlightWords": [
+      "Measure first",
+      "lasting knots"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_09",
+    "text": "Ship a working slice today, polish the edges tomorrow.",
+    "highlightWords": [
+      "working slice",
+      "polish"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_10",
+    "text": "A clear boundary beats ten clever abstractions.",
+    "highlightWords": [
+      "clear boundary",
+      "abstractions"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_11",
+    "text": "Automate the chore you have repeated three Fridays straight.",
+    "highlightWords": [
+      "Automate",
+      "three Fridays"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_12",
+    "text": "Good tests turn late-night deploys into quiet mornings.",
+    "highlightWords": [
+      "Good tests",
+      "quiet mornings"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_13",
+    "text": "Walk away from the screen when a bug stops making sense.",
+    "highlightWords": [
+      "Walk away",
+      "stops making sense"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_14",
+    "text": "Boring tools keep you shipping while trendy ones break.",
+    "highlightWords": [
+      "Boring tools",
+      "shipping"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_15",
+    "text": "Understand the data shape and the logic writes itself.",
+    "highlightWords": [
+      "data shape",
+      "writes itself"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_16",
+    "text": "Leave a short comment explaining why, not what.",
+    "highlightWords": [
+      "why",
+      "not what"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_17",
+    "text": "One deep focus block writes cleaner code than six switches.",
+    "highlightWords": [
+      "focus block",
+      "cleaner code"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_18",
+    "text": "Fix the warning now before it becomes next month's outage.",
+    "highlightWords": [
+      "warning",
+      "outage"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_19",
+    "text": "Refactor gently as you pass through; leave it cleaner.",
+    "highlightWords": [
+      "gently",
+      "cleaner"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_20",
+    "text": "Respect edge cases early so production stays peaceful.",
+    "highlightWords": [
+      "edge cases",
+      "peaceful"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_21",
+    "text": "Every great system began as a humble working prototype.",
+    "highlightWords": [
+      "humble",
+      "prototype"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_22",
+    "text": "Debugging teaches patience no tutorial can fake.",
+    "highlightWords": [
+      "Debugging",
+      "patience"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_23",
+    "text": "Protect uptime with humility and clear documentation.",
+    "highlightWords": [
+      "humility",
+      "documentation"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_24",
+    "text": "Simplicity is the ultimate sophistication.",
+    "highlightWords": [
+      "Simplicity",
+      "sophistication"
+    ],
+    "author": "Leonardo da Vinci",
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_25",
+    "text": "First, grasp the fundamentals; speed follows quietly.",
+    "highlightWords": [
+      "fundamentals",
+      "speed"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_26",
+    "text": "Details make perfection, and perfection is not a detail.",
+    "highlightWords": [
+      "Details",
+      "perfection"
+    ],
+    "author": "Leonardo da Vinci",
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_27",
+    "text": "Knowledge is power, but clear structure makes it usable.",
+    "highlightWords": [
+      "structure",
+      "usable"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_28",
+    "text": "Measure twice, commit once, sleep well.",
+    "highlightWords": [
+      "Measure twice",
+      "sleep well"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_29",
+    "text": "Keep functions short enough to hold in one quiet breath.",
+    "highlightWords": [
+      "short",
+      "quiet breath"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "developer_30",
+    "text": "Build software that respects the user's time and battery.",
+    "highlightWords": [
+      "respects",
+      "time"
+    ],
+    "author": null,
+    "interests": [
+      "Developer"
+    ]
+  },
+  {
+    "id": "doctor_01",
+    "text": "Calm hands and steady voice heal before medicine acts.",
+    "highlightWords": [
+      "Calm hands",
+      "steady voice"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_02",
+    "text": "Listen past the chart; the patient often names the answer.",
+    "highlightWords": [
+      "Listen",
+      "patient"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_03",
+    "text": "Care for your own rest so your judgment stays razor sharp.",
+    "highlightWords": [
+      "rest",
+      "judgment"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_04",
+    "text": "Precision in small questions protects fragile lives.",
+    "highlightWords": [
+      "Precision",
+      "protects"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_05",
+    "text": "Compassion never slows good science; it sharpens it.",
+    "highlightWords": [
+      "Compassion",
+      "sharpens"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_06",
+    "text": "Even in exhausting shifts, kindness leaves a lasting mark.",
+    "highlightWords": [
+      "kindness",
+      "lasting mark"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_07",
+    "text": "Stay humble before what the human body can still teach you.",
+    "highlightWords": [
+      "humble",
+      "teach you"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_08",
+    "text": "Every patient deserves your full presence for those minutes.",
+    "highlightWords": [
+      "full presence",
+      "minutes"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_09",
+    "text": "Double-check calmly when the room begins to rush.",
+    "highlightWords": [
+      "Double-check",
+      "calmly"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_10",
+    "text": "Medicine asks for a sharp mind and an unhardened heart.",
+    "highlightWords": [
+      "sharp mind",
+      "unhardened heart"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_11",
+    "text": "Teach clearly so fear leaves the exam room with clarity.",
+    "highlightWords": [
+      "fear",
+      "clarity"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_12",
+    "text": "Small preventive habits save more lives than heroic rescues.",
+    "highlightWords": [
+      "preventive habits",
+      "save"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_13",
+    "text": "Breathe before opening the next door; reset your calm.",
+    "highlightWords": [
+      "Breathe",
+      "reset"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_14",
+    "text": "Honor every colleague who carries the shift beside you.",
+    "highlightWords": [
+      "colleague",
+      "beside you"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_15",
+    "text": "You cannot pour steady care from an empty reserve.",
+    "highlightWords": [
+      "steady care",
+      "empty reserve"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_16",
+    "text": "Look closer when a story does not fit the easy box.",
+    "highlightWords": [
+      "Look closer",
+      "easy box"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_17",
+    "text": "Hope and honesty belong in the same gentle sentence.",
+    "highlightWords": [
+      "Hope",
+      "honesty"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_18",
+    "text": "Healing often starts the moment someone feels truly heard.",
+    "highlightWords": [
+      "Healing",
+      "truly heard"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_19",
+    "text": "Keep studying quietly; evidence moves forward every year.",
+    "highlightWords": [
+      "studying",
+      "evidence"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_20",
+    "text": "Protect your empathy like your finest instrument.",
+    "highlightWords": [
+      "empathy",
+      "instrument"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_21",
+    "text": "Grace under urgency defines a healer more than speed.",
+    "highlightWords": [
+      "Grace",
+      "urgency"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_22",
+    "text": "Remember why you chose this path on the quietest night.",
+    "highlightWords": [
+      "why",
+      "quietest night"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_23",
+    "text": "Wherever the art of medicine is loved, humanity is loved.",
+    "highlightWords": [
+      "medicine",
+      "humanity"
+    ],
+    "author": "Hippocrates",
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_24",
+    "text": "Cure sometimes, treat often, comfort always.",
+    "highlightWords": [
+      "comfort always",
+      "treat often"
+    ],
+    "author": "Hippocrates",
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_25",
+    "text": "Natural forces within us are the true healers of disease.",
+    "highlightWords": [
+      "true healers",
+      "within us"
+    ],
+    "author": "Hippocrates",
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_26",
+    "text": "Walking is man's best medicine.",
+    "highlightWords": [
+      "Walking",
+      "best medicine"
+    ],
+    "author": "Hippocrates",
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_27",
+    "text": "Make a habit of two things: to help, or not to harm.",
+    "highlightWords": [
+      "help",
+      "not to harm"
+    ],
+    "author": "Hippocrates",
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_28",
+    "text": "He who has health has hope, and hope holds everything.",
+    "highlightWords": [
+      "health",
+      "hope"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_29",
+    "text": "Steady compassion outlasts the longest on-call night.",
+    "highlightWords": [
+      "compassion",
+      "outlasts"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "doctor_30",
+    "text": "Leave every bedside with dignity preserved.",
+    "highlightWords": [
+      "bedside",
+      "dignity"
+    ],
+    "author": null,
+    "interests": [
+      "Doctor"
+    ]
+  },
+  {
+    "id": "engineer_01",
+    "text": "Good engineering makes hard things feel effortless.",
+    "highlightWords": [
+      "effortless",
+      "engineering"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_02",
+    "text": "Respect the laws of physics; shortcuts send invoices later.",
+    "highlightWords": [
+      "physics",
+      "shortcuts"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_03",
+    "text": "Margins of safety are quiet humility built into steel.",
+    "highlightWords": [
+      "safety",
+      "humility"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_04",
+    "text": "Draw it on paper until the flaw reveals itself first.",
+    "highlightWords": [
+      "paper",
+      "flaw"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_05",
+    "text": "Constraints are not walls; they sharpen every design.",
+    "highlightWords": [
+      "Constraints",
+      "sharpen"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_06",
+    "text": "Test the weakest joint before trusting the entire span.",
+    "highlightWords": [
+      "weakest joint",
+      "trusting"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_07",
+    "text": "Tolerance matters most where two different parts meet.",
+    "highlightWords": [
+      "Tolerance",
+      "meet"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_08",
+    "text": "Reliability is beauty that keeps working in bad weather.",
+    "highlightWords": [
+      "Reliability",
+      "bad weather"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_09",
+    "text": "Ask what fails first before celebrating what works now.",
+    "highlightWords": [
+      "fails first",
+      "celebrating"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_10",
+    "text": "Precision saves material, weight, cost, and time together.",
+    "highlightWords": [
+      "Precision",
+      "saves"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_11",
+    "text": "Build things easy to inspect and calm to maintain.",
+    "highlightWords": [
+      "inspect",
+      "maintain"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_12",
+    "text": "One honest measurement outweighs ten confident opinions.",
+    "highlightWords": [
+      "measurement",
+      "opinions"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_13",
+    "text": "Keep drawings clear so the builder never has to guess.",
+    "highlightWords": [
+      "clear",
+      "never has to guess"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_14",
+    "text": "Design for the real world, not the spotless spreadsheet.",
+    "highlightWords": [
+      "real world",
+      "spreadsheet"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_15",
+    "text": "Every prototype is a question answered in physical form.",
+    "highlightWords": [
+      "prototype",
+      "answered"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_16",
+    "text": "Simplify the assembly until nothing left can fall off.",
+    "highlightWords": [
+      "Simplify",
+      "assembly"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_17",
+    "text": "Solve the friction before adding more power.",
+    "highlightWords": [
+      "friction",
+      "power"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_18",
+    "text": "Silent precision is the highest compliment to your craft.",
+    "highlightWords": [
+      "Silent precision",
+      "craft"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_19",
+    "text": "Document every assumption before it turns invisible.",
+    "highlightWords": [
+      "assumption",
+      "invisible"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_20",
+    "text": "Respect maintenance crews; they keep your designs alive.",
+    "highlightWords": [
+      "maintenance",
+      "alive"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_21",
+    "text": "Steady iteration beats overnight genius every decade.",
+    "highlightWords": [
+      "iteration",
+      "genius"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_22",
+    "text": "Check the units twice before cutting once.",
+    "highlightWords": [
+      "units twice",
+      "cutting once"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_23",
+    "text": "I have not failed. I found ten thousand ways that won't work.",
+    "highlightWords": [
+      "not failed",
+      "won't work"
+    ],
+    "author": "Thomas Edison",
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_24",
+    "text": "Genius is one percent inspiration and ninety-nine perspiration.",
+    "highlightWords": [
+      "inspiration",
+      "perspiration"
+    ],
+    "author": "Thomas Edison",
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_25",
+    "text": "The present is theirs; the future is mine.",
+    "highlightWords": [
+      "present",
+      "future"
+    ],
+    "author": "Nikola Tesla",
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_26",
+    "text": "Simplicity is the surest mark of sound design.",
+    "highlightWords": [
+      "Simplicity",
+      "sound design"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_27",
+    "text": "Nature never breaks her own laws.",
+    "highlightWords": [
+      "Nature",
+      "never breaks"
+    ],
+    "author": "Leonardo da Vinci",
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_28",
+    "text": "Mechanics is the paradise of mathematical science.",
+    "highlightWords": [
+      "Mechanics",
+      "paradise"
+    ],
+    "author": "Leonardo da Vinci",
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_29",
+    "text": "Strong foundations stay unseen yet carry everything.",
+    "highlightWords": [
+      "foundations",
+      "carry everything"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "engineer_30",
+    "text": "Think in systems; tune the lever with the widest reach.",
+    "highlightWords": [
+      "systems",
+      "widest reach"
+    ],
+    "author": null,
+    "interests": [
+      "Engineer"
+    ]
+  },
+  {
+    "id": "gamer_01",
+    "text": "Respawn smarter; tilted hands miss easy plays.",
+    "highlightWords": [
+      "Respawn",
+      "tilted hands"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_02",
+    "text": "Study the replay once before blaming the lobby.",
+    "highlightWords": [
+      "replay",
+      "blaming"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_03",
+    "text": "A calm callout wins more matches than loud frustration.",
+    "highlightWords": [
+      "calm callout",
+      "wins"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_04",
+    "text": "Master fundamentals before chasing flashy highlights.",
+    "highlightWords": [
+      "fundamentals",
+      "flashy"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_05",
+    "text": "Tough bosses teach timing, patience, and cool nerves.",
+    "highlightWords": [
+      "timing",
+      "patience"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_06",
+    "text": "Take a water break after a hard loss and reset cleanly.",
+    "highlightWords": [
+      "water break",
+      "reset"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_07",
+    "text": "Play for growth today and rank follows quietly.",
+    "highlightWords": [
+      "growth",
+      "rank"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_08",
+    "text": "Good teammates make average squads unstoppable.",
+    "highlightWords": [
+      "Good teammates",
+      "unstoppable"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_09",
+    "text": "Treat real-life habits like daily quests you never skip.",
+    "highlightWords": [
+      "daily quests",
+      "never skip"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_10",
+    "text": "Respect your eyes, wrists, and sleep between sessions.",
+    "highlightWords": [
+      "eyes",
+      "sleep"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_11",
+    "text": "Positioning beats frantic reaction every round.",
+    "highlightWords": [
+      "Positioning",
+      "reaction"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_12",
+    "text": "Even grandmasters started in the tutorial room.",
+    "highlightWords": [
+      "grandmasters",
+      "tutorial"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_13",
+    "text": "Focus on the next objective, not the last mistake.",
+    "highlightWords": [
+      "next objective",
+      "last mistake"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_14",
+    "text": "Clutch moments belong to players who breathe slow.",
+    "highlightWords": [
+      "Clutch",
+      "breathe slow"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_15",
+    "text": "Save your best energy for the moments that decide maps.",
+    "highlightWords": [
+      "best energy",
+      "decide"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_16",
+    "text": "Grind smart; tired hours only reinforce bad habits.",
+    "highlightWords": [
+      "Grind smart",
+      "bad habits"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_17",
+    "text": "One small tweak per match beats ten random changes.",
+    "highlightWords": [
+      "small tweak",
+      "match"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_18",
+    "text": "Stay respectful in chat; skill speaks louder anyway.",
+    "highlightWords": [
+      "respectful",
+      "skill"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_19",
+    "text": "Enjoy the journey; the end screen comes sooner than expected.",
+    "highlightWords": [
+      "journey",
+      "end screen"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_20",
+    "text": "Learn the map until calm awareness replaces panic.",
+    "highlightWords": [
+      "awareness",
+      "panic"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_21",
+    "text": "Pause, stretch, hydrate, then queue back up sharper.",
+    "highlightWords": [
+      "Pause",
+      "sharper"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_22",
+    "text": "Difficult levels exist to prove how far you have climbed.",
+    "highlightWords": [
+      "prove",
+      "climbed"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_23",
+    "text": "He who has control over himself controls the game.",
+    "highlightWords": [
+      "control",
+      "game"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_24",
+    "text": "Luck is what happens when preparation meets opportunity.",
+    "highlightWords": [
+      "preparation",
+      "opportunity"
+    ],
+    "author": "Seneca",
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_25",
+    "text": "Patience and timing outweigh brute force every time.",
+    "highlightWords": [
+      "Patience",
+      "timing"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_26",
+    "text": "We are stronger together than any solo carry.",
+    "highlightWords": [
+      "stronger together",
+      "solo"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_27",
+    "text": "Victory loves preparation.",
+    "highlightWords": [
+      "Victory",
+      "preparation"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_28",
+    "text": "Keep grinding in real life with the same steady focus.",
+    "highlightWords": [
+      "real life",
+      "steady focus"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_29",
+    "text": "Every wipe writes the strategy for the clear.",
+    "highlightWords": [
+      "wipe",
+      "strategy"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "gamer_30",
+    "text": "Log off proud when the night is won.",
+    "highlightWords": [
+      "Log off",
+      "proud"
+    ],
+    "author": null,
+    "interests": [
+      "Gamer"
+    ]
+  },
+  {
+    "id": "actor_01",
+    "text": "Truth in one quiet glance beats ten shouted lines.",
+    "highlightWords": [
+      "Truth",
+      "quiet glance"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_02",
+    "text": "Listen like it is the very first time you heard the line.",
+    "highlightWords": [
+      "Listen",
+      "first time"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_03",
+    "text": "Rejection checks the fit, never your worth as an artist.",
+    "highlightWords": [
+      "Rejection",
+      "worth"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_04",
+    "text": "Stillness commands a room louder than restless hands.",
+    "highlightWords": [
+      "Stillness",
+      "commands"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_05",
+    "text": "Prepare deeply so you can forget the prep on stage.",
+    "highlightWords": [
+      "Prepare",
+      "forget"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_06",
+    "text": "Every small role builds trust for the lead you want.",
+    "highlightWords": [
+      "small role",
+      "trust"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_07",
+    "text": "Honest eyes turn simple dialogue into unforgettable film.",
+    "highlightWords": [
+      "Honest eyes",
+      "unforgettable"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_08",
+    "text": "Show up warm, off-book, and ready to play.",
+    "highlightWords": [
+      "off-book",
+      "ready"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_09",
+    "text": "Breathe low; calm breath carries the truest voice.",
+    "highlightWords": [
+      "calm breath",
+      "truest voice"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_10",
+    "text": "Audit your habits, not just your self-tapes.",
+    "highlightWords": [
+      "habits",
+      "self-tapes"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_11",
+    "text": "Play the scene's objective, never the result.",
+    "highlightWords": [
+      "objective",
+      "result"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_12",
+    "text": "Curiosity keeps a long run fresh on night ninety.",
+    "highlightWords": [
+      "Curiosity",
+      "fresh"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_13",
+    "text": "Honor your crew; cinema is a choir, never a solo.",
+    "highlightWords": [
+      "crew",
+      "choir"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_14",
+    "text": "Let silence breathe between the beats that matter.",
+    "highlightWords": [
+      "silence",
+      "breathe"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_15",
+    "text": "Keep learning craft between auditions when lights are off.",
+    "highlightWords": [
+      "craft",
+      "lights are off"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_16",
+    "text": "Your uniqueness is the only role nobody else can book.",
+    "highlightWords": [
+      "uniqueness",
+      "nobody else"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_17",
+    "text": "Send the tape, let it go, and enjoy your afternoon.",
+    "highlightWords": [
+      "let it go",
+      "afternoon"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_18",
+    "text": "Vulnerability takes more courage than perfect polish.",
+    "highlightWords": [
+      "Vulnerability",
+      "courage"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_19",
+    "text": "Observe real people kindly; they write your best scenes.",
+    "highlightWords": [
+      "Observe",
+      "real people"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_20",
+    "text": "Warm up the voice and quiet the inner critic first.",
+    "highlightWords": [
+      "quiet",
+      "inner critic"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_21",
+    "text": "Stay rooted in the room when cameras roll close.",
+    "highlightWords": [
+      "rooted",
+      "cameras"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_22",
+    "text": "All the world's a stage, and all the men and women players.",
+    "highlightWords": [
+      "world's a stage",
+      "players"
+    ],
+    "author": "William Shakespeare",
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_23",
+    "text": "To thine own self be true.",
+    "highlightWords": [
+      "own self",
+      "true"
+    ],
+    "author": "William Shakespeare",
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_24",
+    "text": "We know what we are, but know not what we may be.",
+    "highlightWords": [
+      "what we are",
+      "may be"
+    ],
+    "author": "William Shakespeare",
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_25",
+    "text": "Action speaks to the audience louder than perfection.",
+    "highlightWords": [
+      "Action",
+      "audience"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_26",
+    "text": "Courage mounts with occasion.",
+    "highlightWords": [
+      "Courage",
+      "occasion"
+    ],
+    "author": "William Shakespeare",
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_27",
+    "text": "Art is long, and time is fleeting.",
+    "highlightWords": [
+      "Art",
+      "time"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_28",
+    "text": "Stay present in the take; perfection waits in editing.",
+    "highlightWords": [
+      "present",
+      "take"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_29",
+    "text": "Trust the pause right before the honest line.",
+    "highlightWords": [
+      "pause",
+      "honest line"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "actor_30",
+    "text": "Keep showing up to play; the room eventually opens.",
+    "highlightWords": [
+      "showing up",
+      "opens"
+    ],
+    "author": null,
+    "interests": [
+      "Actor"
+    ]
+  },
+  {
+    "id": "youtuber_creator_01",
+    "text": "Publish the honest video before doubt edits it away.",
+    "highlightWords": [
+      "Publish",
+      "doubt"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_02",
+    "text": "One clear idea beats five noisy effects every upload.",
+    "highlightWords": [
+      "clear idea",
+      "noisy effects"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_03",
+    "text": "Hook with value, keep with rhythm, end with respect.",
+    "highlightWords": [
+      "value",
+      "respect"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_04",
+    "text": "Your tenth video teaches lessons your first never could.",
+    "highlightWords": [
+      "tenth video",
+      "lessons"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_05",
+    "text": "Serve one real viewer deeply and the right crowd finds you.",
+    "highlightWords": [
+      "one real viewer",
+      "crowd"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_06",
+    "text": "Done and uploaded beats perfect and stuck in drafts.",
+    "highlightWords": [
+      "uploaded",
+      "drafts"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_07",
+    "text": "Good audio forgives humble lighting every single time.",
+    "highlightWords": [
+      "Good audio",
+      "humble lighting"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_08",
+    "text": "Build a schedule you can keep on your busiest week.",
+    "highlightWords": [
+      "schedule",
+      "busiest week"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_09",
+    "text": "Read comments for clues, never for your self-worth.",
+    "highlightWords": [
+      "clues",
+      "self-worth"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_10",
+    "text": "Small honest improvements compound into real trust.",
+    "highlightWords": [
+      "improvements",
+      "trust"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_11",
+    "text": "Cut every second that does not earn the next second.",
+    "highlightWords": [
+      "Cut",
+      "earn"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_12",
+    "text": "Create what you wish existed when you first began.",
+    "highlightWords": [
+      "wish existed",
+      "began"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_13",
+    "text": "Rest between launches so creativity stays alive.",
+    "highlightWords": [
+      "Rest",
+      "creativity"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_14",
+    "text": "Consistency turns strangers into a loyal community.",
+    "highlightWords": [
+      "Consistency",
+      "community"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_15",
+    "text": "Your voice gets sharper every time you hit record.",
+    "highlightWords": [
+      "voice",
+      "hit record"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_16",
+    "text": "Teach openly; sharing knowledge builds deeper reach.",
+    "highlightWords": [
+      "Teach openly",
+      "reach"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_17",
+    "text": "Trends fade fast; genuine craft keeps earning views.",
+    "highlightWords": [
+      "genuine craft",
+      "views"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_18",
+    "text": "Protect mornings for making before checking analytics.",
+    "highlightWords": [
+      "making",
+      "analytics"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_19",
+    "text": "Story carries viewers longer than expensive gear.",
+    "highlightWords": [
+      "Story",
+      "gear"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_20",
+    "text": "Treat view dips as feedback, not a verdict.",
+    "highlightWords": [
+      "feedback",
+      "verdict"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_21",
+    "text": "One quiet notebook holds a hundred great titles.",
+    "highlightWords": [
+      "notebook",
+      "titles"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_22",
+    "text": "Show the process honestly; people love real progress.",
+    "highlightWords": [
+      "process",
+      "progress"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_23",
+    "text": "Stay patient; roots grow quietly before the bloom.",
+    "highlightWords": [
+      "patient",
+      "roots"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_24",
+    "text": "Write the title clearly before turning on the camera.",
+    "highlightWords": [
+      "title",
+      "camera"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_25",
+    "text": "Make work you will still feel proud of in five years.",
+    "highlightWords": [
+      "proud",
+      "five years"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_26",
+    "text": "What we dwell upon is who we become.",
+    "highlightWords": [
+      "dwell upon",
+      "become"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_27",
+    "text": "Keep it simple; clarity is the warmest welcome.",
+    "highlightWords": [
+      "clarity",
+      "welcome"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_28",
+    "text": "Do not wait for permission to begin sharing.",
+    "highlightWords": [
+      "permission",
+      "begin"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_29",
+    "text": "Make things worth saving, not just worth scrolling.",
+    "highlightWords": [
+      "worth saving",
+      "scrolling"
+    ],
+    "author": null,
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "youtuber_creator_30",
+    "text": "Either write something worth reading or do things worth writing.",
+    "highlightWords": [
+      "worth reading",
+      "worth writing"
+    ],
+    "author": "Benjamin Franklin",
+    "interests": [
+      "YouTuber/Creator"
+    ]
+  },
+  {
+    "id": "senior_01",
+    "text": "Each sunrise is a gentle invitation to savor what matters.",
+    "highlightWords": [
+      "sunrise",
+      "savor"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_02",
+    "text": "A calm walk outside resets the body and brightens the day.",
+    "highlightWords": [
+      "calm walk",
+      "brightens"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_03",
+    "text": "Wisdom grows quieter and kinder with every passing decade.",
+    "highlightWords": [
+      "Wisdom",
+      "kinder"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_04",
+    "text": "Call someone you love today; voices carry warm medicine.",
+    "highlightWords": [
+      "voices",
+      "medicine"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_05",
+    "text": "Curiosity keeps the mind young far better than rushing.",
+    "highlightWords": [
+      "Curiosity",
+      "young"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_06",
+    "text": "Tend small joys daily: morning tea, sunlight, good books.",
+    "highlightWords": [
+      "small joys",
+      "sunlight"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_07",
+    "text": "Your stories are priceless gifts to those coming behind you.",
+    "highlightWords": [
+      "stories",
+      "gifts"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_08",
+    "text": "Move gently every morning; motion keeps joints grateful.",
+    "highlightWords": [
+      "Move gently",
+      "grateful"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_09",
+    "text": "Peace is the richest luxury earned by a thoughtful life.",
+    "highlightWords": [
+      "Peace",
+      "thoughtful life"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_10",
+    "text": "Forgive old burdens lightly and keep today's pockets free.",
+    "highlightWords": [
+      "Forgive",
+      "free"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_11",
+    "text": "Good sleep, fresh water, and laughter heal quietly.",
+    "highlightWords": [
+      "sleep",
+      "laughter"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_12",
+    "text": "It is never too late to learn a song or plant a seed.",
+    "highlightWords": [
+      "never too late",
+      "seed"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_13",
+    "text": "Slow mornings reward you with details rushed years missed.",
+    "highlightWords": [
+      "Slow mornings",
+      "details"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_14",
+    "text": "Gratitude turns an ordinary afternoon into enough.",
+    "highlightWords": [
+      "Gratitude",
+      "enough"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_15",
+    "text": "Keep good company; calm friends lighten every season.",
+    "highlightWords": [
+      "good company",
+      "season"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_16",
+    "text": "Read slowly beside a bright window and let time soften.",
+    "highlightWords": [
+      "Read slowly",
+      "soften"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_17",
+    "text": "You have weathered hard storms and still greet the light.",
+    "highlightWords": [
+      "storms",
+      "light"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_18",
+    "text": "Kind words spoken today echo longer than we ever see.",
+    "highlightWords": [
+      "Kind words",
+      "echo"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_19",
+    "text": "Stretch gently, breathe deep, and trust your steady pace.",
+    "highlightWords": [
+      "breathe deep",
+      "steady pace"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_20",
+    "text": "Every wrinkle maps a smile, a lesson, or a life lived well.",
+    "highlightWords": [
+      "smile",
+      "lived well"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_21",
+    "text": "Very little is needed to make a happy life; it is within you.",
+    "highlightWords": [
+      "happy life",
+      "within you"
+    ],
+    "author": "Marcus Aurelius",
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_22",
+    "text": "The happiness of your life depends on quality of thoughts.",
+    "highlightWords": [
+      "happiness",
+      "thoughts"
+    ],
+    "author": "Marcus Aurelius",
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_23",
+    "text": "How calm the soul becomes when it lets go of petty things.",
+    "highlightWords": [
+      "calm",
+      "lets go"
+    ],
+    "author": "Marcus Aurelius",
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_24",
+    "text": "Count your years by memories made and kindness shared.",
+    "highlightWords": [
+      "memories",
+      "kindness"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_25",
+    "text": "Nature does not hurry, yet everything is accomplished.",
+    "highlightWords": [
+      "not hurry",
+      "accomplished"
+    ],
+    "author": "Lao Tzu",
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_26",
+    "text": "A journey of a thousand miles begins with a single step.",
+    "highlightWords": [
+      "thousand miles",
+      "single step"
+    ],
+    "author": "Lao Tzu",
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_27",
+    "text": "He who knows that enough is enough will always have enough.",
+    "highlightWords": [
+      "enough",
+      "always"
+    ],
+    "author": "Lao Tzu",
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_28",
+    "text": "Do not go where the path may lead; leave a gentle trail.",
+    "highlightWords": [
+      "gentle trail",
+      "path"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_29",
+    "text": "Keep the window open to wonder at every age.",
+    "highlightWords": [
+      "wonder",
+      "every age"
+    ],
+    "author": null,
+    "interests": [
+      "Senior"
+    ]
+  },
+  {
+    "id": "senior_30",
+    "text": "Life is really simple, but we insist on making it complicated.",
+    "highlightWords": [
+      "simple",
+      "complicated"
+    ],
+    "author": "Confucius",
+    "interests": [
+      "Senior"
+    ]
+  }
+]
